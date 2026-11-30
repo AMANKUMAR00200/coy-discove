@@ -21,7 +21,6 @@ npm run reset      # reseed the demo data (or use "Reset demo data" on the empty
 The app opens on **Home**, a blank placeholder for Coy's existing experience. **Discover** has two views: **For you** (the deck) and **Matches**.
 
 ### A 30-second demo
-
 1. Open **Discover**. Drag the first card right, or press **→**.
 2. Pass on the second card with the **✕** button, or **←**.
 3. Like the third card (Neha). She has already liked you, so **It's a match!** appears.
@@ -29,6 +28,14 @@ The app opens on **Home**, a blank placeholder for Coy's existing experience. **
 5. Swipe through the rest to reach the empty state.
 
 Nine of the 32 seeded profiles have already liked you and three have passed on you (`LIKED_CURRENT_USER` and `PASSED_ON_CURRENT_USER` in `src/server/seed.ts`). Placeholder photos come from randomuser.me. If they can't load, the card shows a monogram instead.
+
+### screenshots
+<img width="739" height="1600" alt="cop3" src="https://github.com/user-attachments/assets/a7068cf6-7ec2-4fa9-8feb-8fa576aa97f9" />
+
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a92dc08-11cd-40af-bb9c-fc99c7934df6" />
+
+ <img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/e90792d7-26ca-4304-b63d-ef80695b1cfe" />
+
 
 ## How it meets the brief
 
